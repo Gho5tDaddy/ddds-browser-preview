@@ -114,14 +114,14 @@
         throw new Error('This preview requires HTTPS and a current browser.');
       await window.dddsBrowserStartup.prepareWorker(navigator.serviceWorker);
       const script=document.createElement('script');
-      script.src='Build/48aa4addd8eac4f3fede46c359e7534d.loader.js';
+      script.src='Build/c5043e0473537f38c17f0f689cc15b1d.loader.js';
       await new Promise((resolve,reject)=>{script.onload=resolve;script.onerror=reject;document.body.append(script);});
       const hasTouch=!!window.dddsReadTouchPad;
       const config={
         arguments:[],
-        dataUrl:'Build/a0d18c05f665b43afa50db5edfb7e007.data',
-        frameworkUrl:'Build/5b6d84810d3ed8e8b3476ba0963f8bb3.framework.js',
-        codeUrl:'Build/348aed3da3c694fd219b006ecc0d8e05.wasm',
+        dataUrl:'Build/32c030842c925804609f2a164771f514.data',
+        frameworkUrl:'Build/a68686ecb4aa8c81b0b265018bd75ee4.framework.js',
+        codeUrl:'Build/ded2ce0779efcf02d8d113df8a2e8378.wasm',
         streamingAssetsUrl:'StreamingAssets',
         companyName:"DDDS",
         productName:"Dice Drinks and Death Saves",
