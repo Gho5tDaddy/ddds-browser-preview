@@ -17566,7 +17566,11 @@ var dynCall_iiiiffi = Module["dynCall_iiiiffi"] = createExportWrapper("dynCall_i
 /** @type {function(...*):?} */
 var dynCall_iiiifffi = Module["dynCall_iiiifffi"] = createExportWrapper("dynCall_iiiifffi");
 /** @type {function(...*):?} */
+var dynCall_iiiffifffi = Module["dynCall_iiiffifffi"] = createExportWrapper("dynCall_iiiffifffi");
+/** @type {function(...*):?} */
 var dynCall_viifiiii = Module["dynCall_viifiiii"] = createExportWrapper("dynCall_viifiiii");
+/** @type {function(...*):?} */
+var dynCall_iiifffi = Module["dynCall_iiifffi"] = createExportWrapper("dynCall_iiifffi");
 /** @type {function(...*):?} */
 var dynCall_iiifiii = Module["dynCall_iiifiii"] = createExportWrapper("dynCall_iiifiii");
 /** @type {function(...*):?} */
