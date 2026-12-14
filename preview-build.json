@@ -7,28 +7,28 @@
     },
     {
       "path": "index.html",
-      "bytes": 8958,
-      "sha256": "4e53cefea3a905640905a67a2abda3304f5a0fdc3b52a50b4807c9c753740ec2"
+      "bytes": 9125,
+      "sha256": "18f2de0a250dded160cc8981b2e918539a905f51f7ea7505d875148d896b9f78"
     },
     {
       "path": "preview-assets.json",
-      "bytes": 578,
-      "sha256": "ee4f02ca965bc5da74ff809faa997cc664eabf4983c2bb338304782aaf50d400"
+      "bytes": 646,
+      "sha256": "f08c914f10487b7ee0b67d14195906a9cf0c1b118d13dd0f6546ca9c6c45c554"
     },
     {
       "path": "preview-worker.js",
-      "bytes": 2251,
-      "sha256": "6d2a59e5ec30872ddc99543912fe9294bf9864dd88979b6b7f08a784823e483b"
+      "bytes": 2294,
+      "sha256": "a03132f9b923bdccafa6229e403606fea3270a7aedc827c6d9fe908e848387aa"
     },
     {
       "path": "TemplateData/browser-startup.js",
-      "bytes": 1038,
-      "sha256": "e42d4e9e7e7fe9bbe602c897a8ef3f87ef28c5b0d1487748a286ce75d93a4b23"
+      "bytes": 1068,
+      "sha256": "bb7d7c00992e75700af294b24b11e14c710c1ed72adebfa6f3556bbda7dff3c5"
     },
     {
       "path": "TemplateData/render-budget.js",
-      "bytes": 1797,
-      "sha256": "f141d3ca1c52b304ae049b27b4a742c7daeb54e5fc1ba9a2ca0c9e6c8d94300b"
+      "bytes": 1842,
+      "sha256": "92a2883c54db241240f6fb1d0813964ac35401a153a5ad5e824ce3c38c37db61"
     },
     {
       "path": "TemplateData/title.png",
@@ -37,69 +37,74 @@
     },
     {
       "path": "TemplateData/touch-pad.css",
-      "bytes": 3661,
-      "sha256": "52fa4c793209a83702dba4cdcfdfc150fa10e846cac56a4833c349f3f4654476"
+      "bytes": 3771,
+      "sha256": "debf118d3941b6cc0ee84b0de1be8ed1e7fa4630836b64de6dee4d2b3d2f1d8d"
     },
     {
       "path": "TemplateData/touch-pad.js",
-      "bytes": 3759,
-      "sha256": "939cdd4ca5e360a52eaab3bfdd609d6613bbef1eaa0b611b3730410c817b2ef3"
+      "bytes": 3867,
+      "sha256": "38005d3f701b2d69e15e5d85d8da538cd345fe3359eba090f60c7be0eae7d088"
     },
     {
       "path": "StreamingAssets/Licenses/LilitaOne-OFL.txt",
-      "bytes": 4390,
-      "sha256": "9c14147639ea90cfa41b0645c77b4fa642494d11696e2a9f5cd2d9b5843c1a6e"
+      "bytes": 4484,
+      "sha256": "b03c60af32c7bb99a7ae02e3af66a5a6e0632ec090007771de34c0c934f85137"
     },
     {
-      "path": "Build/80c24af617039ffee34a5b7ba3829065.wasm.3da273ca27925820.0.gz",
-      "bytes": 24146062,
-      "sha256": "3da273ca279258206bdcf24caba92600a7dd3eb6d54df7c21cc20617b782b58b"
+      "path": "Build/1ebffd20950ca51f68fff0ae2dce20a7.wasm.30118e62d9e427a3.0.gz",
+      "bytes": 24156508,
+      "sha256": "30118e62d9e427a3bc3b297e0d315942b137ad9f570dfaaff9dce2c1a05aebf2"
     },
     {
-      "path": "Build/8dc7b4da8a08a351b65867d0e5c84fa1.framework.js",
-      "bytes": 826979,
-      "sha256": "bdf96c6e35dc1db587e74ed4f4616def7066e0705dacb3959d3eb3673fa72a07"
-    },
-    {
-      "path": "Build/c2b58a60708ba1edc41ec480a3657213.data.3758e6f558234285.0.gz",
+      "path": "Build/78ed0d7eb65606a3894f6a5e3f966a9a.data.37f2db40ed5f7859.0.gz",
       "bytes": 83886080,
-      "sha256": "2f931119e0360bc9ea5fcc45e6014c0662b886797a40f4ae8672e97a88e019db"
+      "sha256": "f3d6b87b691152ffe75c858bb53ccc96b9dba074541b1587183e4015b88bd94a"
     },
     {
-      "path": "Build/c2b58a60708ba1edc41ec480a3657213.data.3758e6f558234285.1.gz",
+      "path": "Build/78ed0d7eb65606a3894f6a5e3f966a9a.data.37f2db40ed5f7859.1.gz",
       "bytes": 83886080,
-      "sha256": "7e85653fea8b9ae0d139176c61f80ff28a3a57d355302eabf177d0eb53873025"
+      "sha256": "7444f8da35fb83ded82ba875b761d0658650c0768b70f36560121f8a84390089"
     },
     {
-      "path": "Build/c2b58a60708ba1edc41ec480a3657213.data.3758e6f558234285.2.gz",
+      "path": "Build/78ed0d7eb65606a3894f6a5e3f966a9a.data.37f2db40ed5f7859.2.gz",
       "bytes": 83886080,
-      "sha256": "553c670ce32a28168770a2b54f25389d8830b3acf78129c9f818483a5d797e0f"
+      "sha256": "56baf7263b89a3287e4f966c412b68dc92b58d7c1dc153dd6299fcd64fcef07a"
     },
     {
-      "path": "Build/c2b58a60708ba1edc41ec480a3657213.data.3758e6f558234285.3.gz",
-      "bytes": 48791484,
-      "sha256": "8824d67af85bf659b279b8d94d551766723344909c363139c03824233d31b837"
+      "path": "Build/78ed0d7eb65606a3894f6a5e3f966a9a.data.37f2db40ed5f7859.3.gz",
+      "bytes": 83886080,
+      "sha256": "85eae92c7fee58cbc0f48f5b397352a7852ad35461751baab6bccc743901132f"
     },
     {
-      "path": "Build/ed9653717b83079e6f9ad1301e19f476.loader.js",
+      "path": "Build/78ed0d7eb65606a3894f6a5e3f966a9a.data.37f2db40ed5f7859.4.gz",
+      "bytes": 13907714,
+      "sha256": "dc7a10028ce31bc0ddd8abeffc34224b042b0ace6e10194465c3625854dbba9d"
+    },
+    {
+      "path": "Build/ab06bfc2d36a5fa4cff0439c666700c4.loader.js",
       "bytes": 58344,
-      "sha256": "adf815a3a3faaa26947eacebce31f030b90a68fa33d4d301596f3fa37d16e572"
+      "sha256": "7114c53e3a76475df1f1d1b34a424000fd67fa916aa6325b3052cdc516a7ad1d"
+    },
+    {
+      "path": "Build/b9a7a432a0e544d02b17c895338127fd.framework.js",
+      "bytes": 827525,
+      "sha256": "6a66ae3fb8f6a55b6e2801c2f5c699445a91f3ffae03ab9fe47bf778cdfb4d13"
     }
   ],
   "compressed": [
     {
-      "file": "Build/80c24af617039ffee34a5b7ba3829065.wasm",
-      "rawBytes": 107133491,
-      "downloadBytes": 24146062,
-      "sha256": "3da273ca279258206bdcf24caba92600a7dd3eb6d54df7c21cc20617b782b58b",
+      "file": "Build/1ebffd20950ca51f68fff0ae2dce20a7.wasm",
+      "rawBytes": 107150721,
+      "downloadBytes": 24156508,
+      "sha256": "30118e62d9e427a3bc3b297e0d315942b137ad9f570dfaaff9dce2c1a05aebf2",
       "parts": 1
     },
     {
-      "file": "Build/c2b58a60708ba1edc41ec480a3657213.data",
-      "rawBytes": 342601953,
-      "downloadBytes": 300449724,
-      "sha256": "3758e6f55823428502189ee2fdb4b0f548af737bcffc3b3f724661d6e94040ea",
-      "parts": 4
+      "file": "Build/78ed0d7eb65606a3894f6a5e3f966a9a.data",
+      "rawBytes": 397732867,
+      "downloadBytes": 349452034,
+      "sha256": "37f2db40ed5f7859a996e36a7d3a3c1d9ff4dcef1bf7d3c7d20330b8bce828d3",
+      "parts": 5
     }
   ]
 }

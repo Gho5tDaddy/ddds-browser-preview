@@ -17038,6 +17038,7 @@ var wasmImports = {
   "invoke_viifii": invoke_viifii,
   "invoke_viifiifi": invoke_viifiifi,
   "invoke_viifiii": invoke_viifiii,
+  "invoke_viifiiii": invoke_viifiiii,
   "invoke_viii": invoke_viii,
   "invoke_viiidi": invoke_viiidi,
   "invoke_viiidiii": invoke_viiidiii,
@@ -17490,17 +17491,19 @@ var dynCall_vjjjiiii = Module["dynCall_vjjjiiii"] = createExportWrapper("dynCall
 /** @type {function(...*):?} */
 var dynCall_vjiiiii = Module["dynCall_vjiiiii"] = createExportWrapper("dynCall_vjiiiii");
 /** @type {function(...*):?} */
-var dynCall_iiififfi = Module["dynCall_iiififfi"] = createExportWrapper("dynCall_iiififfi");
+var dynCall_viiffifi = Module["dynCall_viiffifi"] = createExportWrapper("dynCall_viiffifi");
 /** @type {function(...*):?} */
-var dynCall_viiiffifi = Module["dynCall_viiiffifi"] = createExportWrapper("dynCall_viiiffifi");
+var dynCall_viiififi = Module["dynCall_viiififi"] = createExportWrapper("dynCall_viiififi");
 /** @type {function(...*):?} */
 var dynCall_vfii = Module["dynCall_vfii"] = createExportWrapper("dynCall_vfii");
 /** @type {function(...*):?} */
-var dynCall_vffffi = Module["dynCall_vffffi"] = createExportWrapper("dynCall_vffffi");
+var dynCall_viiiffifi = Module["dynCall_viiiffifi"] = createExportWrapper("dynCall_viiiffifi");
 /** @type {function(...*):?} */
-var dynCall_ifi = Module["dynCall_ifi"] = createExportWrapper("dynCall_ifi");
+var dynCall_viifffifi = Module["dynCall_viifffifi"] = createExportWrapper("dynCall_viifffifi");
 /** @type {function(...*):?} */
-var dynCall_vifiii = Module["dynCall_vifiii"] = createExportWrapper("dynCall_vifiii");
+var dynCall_viiifiifi = Module["dynCall_viiifiifi"] = createExportWrapper("dynCall_viiifiifi");
+/** @type {function(...*):?} */
+var dynCall_viiiiffiiffi = Module["dynCall_viiiiffiiffi"] = createExportWrapper("dynCall_viiiiffiiffi");
 /** @type {function(...*):?} */
 var dynCall_iifii = Module["dynCall_iifii"] = createExportWrapper("dynCall_iifii");
 /** @type {function(...*):?} */
@@ -17510,19 +17513,19 @@ var dynCall_fiffiii = Module["dynCall_fiffiii"] = createExportWrapper("dynCall_f
 /** @type {function(...*):?} */
 var dynCall_viifffi = Module["dynCall_viifffi"] = createExportWrapper("dynCall_viifffi");
 /** @type {function(...*):?} */
-var dynCall_viifffifi = Module["dynCall_viifffifi"] = createExportWrapper("dynCall_viifffifi");
+var dynCall_ifi = Module["dynCall_ifi"] = createExportWrapper("dynCall_ifi");
 /** @type {function(...*):?} */
-var dynCall_viiifiifi = Module["dynCall_viiifiifi"] = createExportWrapper("dynCall_viiifiifi");
-/** @type {function(...*):?} */
-var dynCall_viiffifi = Module["dynCall_viiffifi"] = createExportWrapper("dynCall_viiffifi");
-/** @type {function(...*):?} */
-var dynCall_viiiiffiiffi = Module["dynCall_viiiiffiiffi"] = createExportWrapper("dynCall_viiiiffiiffi");
-/** @type {function(...*):?} */
-var dynCall_viiififi = Module["dynCall_viiififi"] = createExportWrapper("dynCall_viiififi");
+var dynCall_vifiii = Module["dynCall_vifiii"] = createExportWrapper("dynCall_vifiii");
 /** @type {function(...*):?} */
 var dynCall_viifffiiiii = Module["dynCall_viifffiiiii"] = createExportWrapper("dynCall_viifffiiiii");
 /** @type {function(...*):?} */
 var dynCall_iiiffifi = Module["dynCall_iiiffifi"] = createExportWrapper("dynCall_iiiffifi");
+/** @type {function(...*):?} */
+var dynCall_iiififfi = Module["dynCall_iiififfi"] = createExportWrapper("dynCall_iiififfi");
+/** @type {function(...*):?} */
+var dynCall_vffffi = Module["dynCall_vffffi"] = createExportWrapper("dynCall_vffffi");
+/** @type {function(...*):?} */
+var dynCall_viifiiii = Module["dynCall_viifiiii"] = createExportWrapper("dynCall_viifiiii");
 /** @type {function(...*):?} */
 var dynCall_vifdi = Module["dynCall_vifdi"] = createExportWrapper("dynCall_vifdi");
 /** @type {function(...*):?} */
@@ -17568,8 +17571,6 @@ var dynCall_iiiifffi = Module["dynCall_iiiifffi"] = createExportWrapper("dynCall
 /** @type {function(...*):?} */
 var dynCall_iiiffifffi = Module["dynCall_iiiffifffi"] = createExportWrapper("dynCall_iiiffifffi");
 /** @type {function(...*):?} */
-var dynCall_viifiiii = Module["dynCall_viifiiii"] = createExportWrapper("dynCall_viifiiii");
-/** @type {function(...*):?} */
 var dynCall_iiifffi = Module["dynCall_iiifffi"] = createExportWrapper("dynCall_iiifffi");
 /** @type {function(...*):?} */
 var dynCall_iiifiii = Module["dynCall_iiifiii"] = createExportWrapper("dynCall_iiifiii");
@@ -17586,6 +17587,12 @@ var dynCall_viifffii = Module["dynCall_viifffii"] = createExportWrapper("dynCall
 /** @type {function(...*):?} */
 var dynCall_iiiiiiffii = Module["dynCall_iiiiiiffii"] = createExportWrapper("dynCall_iiiiiiffii");
 /** @type {function(...*):?} */
+var dynCall_iiiiffii = Module["dynCall_iiiiffii"] = createExportWrapper("dynCall_iiiiffii");
+/** @type {function(...*):?} */
+var dynCall_iddi = Module["dynCall_iddi"] = createExportWrapper("dynCall_iddi");
+/** @type {function(...*):?} */
+var dynCall_diii = Module["dynCall_diii"] = createExportWrapper("dynCall_diii");
+/** @type {function(...*):?} */
 var dynCall_viiifiii = Module["dynCall_viiifiii"] = createExportWrapper("dynCall_viiifiii");
 /** @type {function(...*):?} */
 var dynCall_viiffii = Module["dynCall_viiffii"] = createExportWrapper("dynCall_viiffii");
@@ -17593,6 +17600,8 @@ var dynCall_viiffii = Module["dynCall_viiffii"] = createExportWrapper("dynCall_v
 var dynCall_idii = Module["dynCall_idii"] = createExportWrapper("dynCall_idii");
 /** @type {function(...*):?} */
 var dynCall_viiffffi = Module["dynCall_viiffffi"] = createExportWrapper("dynCall_viiffffi");
+/** @type {function(...*):?} */
+var dynCall_iiiifffiiii = Module["dynCall_iiiifffiiii"] = createExportWrapper("dynCall_iiiifffiiii");
 /** @type {function(...*):?} */
 var dynCall_viiifffi = Module["dynCall_viiifffi"] = createExportWrapper("dynCall_viiifffi");
 /** @type {function(...*):?} */
@@ -17741,8 +17750,6 @@ var dynCall_iiiiiiffiiiiiiiiiiiiiii = Module["dynCall_iiiiiiffiiiiiiiiiiiiiii"] 
 var dynCall_viijji = Module["dynCall_viijji"] = createExportWrapper("dynCall_viijji");
 /** @type {function(...*):?} */
 var dynCall_viififii = Module["dynCall_viififii"] = createExportWrapper("dynCall_viififii");
-/** @type {function(...*):?} */
-var dynCall_diii = Module["dynCall_diii"] = createExportWrapper("dynCall_diii");
 /** @type {function(...*):?} */
 var dynCall_jijji = Module["dynCall_jijji"] = createExportWrapper("dynCall_jijji");
 /** @type {function(...*):?} */
@@ -17909,8 +17916,6 @@ var dynCall_viijijji = Module["dynCall_viijijji"] = createExportWrapper("dynCall
 var dynCall_vijijji = Module["dynCall_vijijji"] = createExportWrapper("dynCall_vijijji");
 /** @type {function(...*):?} */
 var dynCall_vidii = Module["dynCall_vidii"] = createExportWrapper("dynCall_vidii");
-/** @type {function(...*):?} */
-var dynCall_iddi = Module["dynCall_iddi"] = createExportWrapper("dynCall_iddi");
 /** @type {function(...*):?} */
 var dynCall_ifiii = Module["dynCall_ifiii"] = createExportWrapper("dynCall_ifiii");
 /** @type {function(...*):?} */
@@ -19272,10 +19277,10 @@ function invoke_viiff(index,a1,a2,a3,a4) {
   }
 }
 
-function invoke_iiififfi(index,a1,a2,a3,a4,a5,a6,a7) {
+function invoke_viifffiiiii(index,a1,a2,a3,a4,a5,a6,a7,a8,a9,a10) {
   var sp = stackSave();
   try {
-    return dynCall_iiififfi(index,a1,a2,a3,a4,a5,a6,a7);
+    dynCall_viifffiiiii(index,a1,a2,a3,a4,a5,a6,a7,a8,a9,a10);
   } catch(e) {
     stackRestore(sp);
     if (!(e instanceof EmscriptenEH)) throw e;
@@ -19283,10 +19288,43 @@ function invoke_iiififfi(index,a1,a2,a3,a4,a5,a6,a7) {
   }
 }
 
-function invoke_viiiffifi(index,a1,a2,a3,a4,a5,a6,a7,a8) {
+function invoke_iiiffifi(index,a1,a2,a3,a4,a5,a6,a7) {
   var sp = stackSave();
   try {
-    dynCall_viiiffifi(index,a1,a2,a3,a4,a5,a6,a7,a8);
+    return dynCall_iiiffifi(index,a1,a2,a3,a4,a5,a6,a7);
+  } catch(e) {
+    stackRestore(sp);
+    if (!(e instanceof EmscriptenEH)) throw e;
+    _setThrew(1, 0);
+  }
+}
+
+function invoke_iifii(index,a1,a2,a3,a4) {
+  var sp = stackSave();
+  try {
+    return dynCall_iifii(index,a1,a2,a3,a4);
+  } catch(e) {
+    stackRestore(sp);
+    if (!(e instanceof EmscriptenEH)) throw e;
+    _setThrew(1, 0);
+  }
+}
+
+function invoke_viiffifi(index,a1,a2,a3,a4,a5,a6,a7) {
+  var sp = stackSave();
+  try {
+    dynCall_viiffifi(index,a1,a2,a3,a4,a5,a6,a7);
+  } catch(e) {
+    stackRestore(sp);
+    if (!(e instanceof EmscriptenEH)) throw e;
+    _setThrew(1, 0);
+  }
+}
+
+function invoke_viiififi(index,a1,a2,a3,a4,a5,a6,a7) {
+  var sp = stackSave();
+  try {
+    dynCall_viiififi(index,a1,a2,a3,a4,a5,a6,a7);
   } catch(e) {
     stackRestore(sp);
     if (!(e instanceof EmscriptenEH)) throw e;
@@ -19305,10 +19343,10 @@ function invoke_vfii(index,a1,a2,a3) {
   }
 }
 
-function invoke_vffffi(index,a1,a2,a3,a4,a5) {
+function invoke_viiiffifi(index,a1,a2,a3,a4,a5,a6,a7,a8) {
   var sp = stackSave();
   try {
-    dynCall_vffffi(index,a1,a2,a3,a4,a5);
+    dynCall_viiiffifi(index,a1,a2,a3,a4,a5,a6,a7,a8);
   } catch(e) {
     stackRestore(sp);
     if (!(e instanceof EmscriptenEH)) throw e;
@@ -19316,10 +19354,10 @@ function invoke_vffffi(index,a1,a2,a3,a4,a5) {
   }
 }
 
-function invoke_ifi(index,a1,a2) {
+function invoke_viifffifi(index,a1,a2,a3,a4,a5,a6,a7,a8) {
   var sp = stackSave();
   try {
-    return dynCall_ifi(index,a1,a2);
+    dynCall_viifffifi(index,a1,a2,a3,a4,a5,a6,a7,a8);
   } catch(e) {
     stackRestore(sp);
     if (!(e instanceof EmscriptenEH)) throw e;
@@ -19327,10 +19365,10 @@ function invoke_ifi(index,a1,a2) {
   }
 }
 
-function invoke_vifiii(index,a1,a2,a3,a4,a5) {
+function invoke_viiifiifi(index,a1,a2,a3,a4,a5,a6,a7,a8) {
   var sp = stackSave();
   try {
-    dynCall_vifiii(index,a1,a2,a3,a4,a5);
+    dynCall_viiifiifi(index,a1,a2,a3,a4,a5,a6,a7,a8);
   } catch(e) {
     stackRestore(sp);
     if (!(e instanceof EmscriptenEH)) throw e;
@@ -19338,21 +19376,10 @@ function invoke_vifiii(index,a1,a2,a3,a4,a5) {
   }
 }
 
-function invoke_fiifi(index,a1,a2,a3,a4) {
+function invoke_viiiiffiiffi(index,a1,a2,a3,a4,a5,a6,a7,a8,a9,a10,a11) {
   var sp = stackSave();
   try {
-    return dynCall_fiifi(index,a1,a2,a3,a4);
-  } catch(e) {
-    stackRestore(sp);
-    if (!(e instanceof EmscriptenEH)) throw e;
-    _setThrew(1, 0);
-  }
-}
-
-function invoke_iifii(index,a1,a2,a3,a4) {
-  var sp = stackSave();
-  try {
-    return dynCall_iifii(index,a1,a2,a3,a4);
+    dynCall_viiiiffiiffi(index,a1,a2,a3,a4,a5,a6,a7,a8,a9,a10,a11);
   } catch(e) {
     stackRestore(sp);
     if (!(e instanceof EmscriptenEH)) throw e;
@@ -19404,10 +19431,10 @@ function invoke_viifffi(index,a1,a2,a3,a4,a5,a6) {
   }
 }
 
-function invoke_viifffifi(index,a1,a2,a3,a4,a5,a6,a7,a8) {
+function invoke_ifi(index,a1,a2) {
   var sp = stackSave();
   try {
-    dynCall_viifffifi(index,a1,a2,a3,a4,a5,a6,a7,a8);
+    return dynCall_ifi(index,a1,a2);
   } catch(e) {
     stackRestore(sp);
     if (!(e instanceof EmscriptenEH)) throw e;
@@ -19415,10 +19442,10 @@ function invoke_viifffifi(index,a1,a2,a3,a4,a5,a6,a7,a8) {
   }
 }
 
-function invoke_viiifiifi(index,a1,a2,a3,a4,a5,a6,a7,a8) {
+function invoke_vifiii(index,a1,a2,a3,a4,a5) {
   var sp = stackSave();
   try {
-    dynCall_viiifiifi(index,a1,a2,a3,a4,a5,a6,a7,a8);
+    dynCall_vifiii(index,a1,a2,a3,a4,a5);
   } catch(e) {
     stackRestore(sp);
     if (!(e instanceof EmscriptenEH)) throw e;
@@ -19426,10 +19453,10 @@ function invoke_viiifiifi(index,a1,a2,a3,a4,a5,a6,a7,a8) {
   }
 }
 
-function invoke_viiffifi(index,a1,a2,a3,a4,a5,a6,a7) {
+function invoke_fiifi(index,a1,a2,a3,a4) {
   var sp = stackSave();
   try {
-    dynCall_viiffifi(index,a1,a2,a3,a4,a5,a6,a7);
+    return dynCall_fiifi(index,a1,a2,a3,a4);
   } catch(e) {
     stackRestore(sp);
     if (!(e instanceof EmscriptenEH)) throw e;
@@ -19437,10 +19464,10 @@ function invoke_viiffifi(index,a1,a2,a3,a4,a5,a6,a7) {
   }
 }
 
-function invoke_viiiiffiiffi(index,a1,a2,a3,a4,a5,a6,a7,a8,a9,a10,a11) {
+function invoke_iiififfi(index,a1,a2,a3,a4,a5,a6,a7) {
   var sp = stackSave();
   try {
-    dynCall_viiiiffiiffi(index,a1,a2,a3,a4,a5,a6,a7,a8,a9,a10,a11);
+    return dynCall_iiififfi(index,a1,a2,a3,a4,a5,a6,a7);
   } catch(e) {
     stackRestore(sp);
     if (!(e instanceof EmscriptenEH)) throw e;
@@ -19448,10 +19475,10 @@ function invoke_viiiiffiiffi(index,a1,a2,a3,a4,a5,a6,a7,a8,a9,a10,a11) {
   }
 }
 
-function invoke_viiififi(index,a1,a2,a3,a4,a5,a6,a7) {
+function invoke_vffffi(index,a1,a2,a3,a4,a5) {
   var sp = stackSave();
   try {
-    dynCall_viiififi(index,a1,a2,a3,a4,a5,a6,a7);
+    dynCall_vffffi(index,a1,a2,a3,a4,a5);
   } catch(e) {
     stackRestore(sp);
     if (!(e instanceof EmscriptenEH)) throw e;
@@ -19459,21 +19486,10 @@ function invoke_viiififi(index,a1,a2,a3,a4,a5,a6,a7) {
   }
 }
 
-function invoke_viifffiiiii(index,a1,a2,a3,a4,a5,a6,a7,a8,a9,a10) {
+function invoke_viifiiii(index,a1,a2,a3,a4,a5,a6,a7) {
   var sp = stackSave();
   try {
-    dynCall_viifffiiiii(index,a1,a2,a3,a4,a5,a6,a7,a8,a9,a10);
-  } catch(e) {
-    stackRestore(sp);
-    if (!(e instanceof EmscriptenEH)) throw e;
-    _setThrew(1, 0);
-  }
-}
-
-function invoke_iiiffifi(index,a1,a2,a3,a4,a5,a6,a7) {
-  var sp = stackSave();
-  try {
-    return dynCall_iiiffifi(index,a1,a2,a3,a4,a5,a6,a7);
+    dynCall_viifiiii(index,a1,a2,a3,a4,a5,a6,a7);
   } catch(e) {
     stackRestore(sp);
     if (!(e instanceof EmscriptenEH)) throw e;

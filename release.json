@@ -1,22 +1,9 @@
 {
   "kind": "Playable development preview",
-  "source": "60c6d4633bc444cf4b24ff91dbfc0546ecb1259c",
+  "source": "385405f5c86cf41add623975b915fd96bcbda795",
   "unity": "6000.3.24f1",
-  "previousPublication": "69a1001c4e5b9675412a728d96f44d17ed846083",
-  "webRun": "2d219e4b5e3d449baca7da9e5bb9b99b",
-  "windowsRun": "f9da4f719007449fbb093bd47e92cc84",
-  "editRun": "fbb2b7dbfdea4d1abe12163f703b294e",
-  "graphicsRun": "5068e647a08f48869697472b2b12217f",
-  "editTests": 416,
-  "graphicsTests": 127,
-  "downloadBytes": 327244509,
-  "browserRoute": "Fresh four-hero tutorial, Dreanar and captioned failed resurrection, Graziella/Owlbear/Mezro/Ricky, reload, same-URL saved-progress upgrade and twelve walk-up tavern services checked",
-  "changes": "Tustep twelve-pose opening kick with a short forward step and accurate contact; smoother Ferocitus idle, Gerthie walk and Bear charge; longer physical charged attacks and knockback; modest melee reach and lesson-position fix",
-  "title": "New Game, Continue, optional tutorial and four-hero choice",
-  "touch": true,
-  "audio": "Short continuous stereo digital mix checked; physical and sustained listening remain provisional",
-  "loading": "Actual registration/ready/control timeouts and touch Retry checked",
-  "localChecksPassed": true,
-  "physicalMobileAcceptance": "Provisional",
-  "remaining": "Further abilities/reactions and animation polish, known wall-edge dance-grab snap, other receiver/PvP fitting, 30-minute pacing, kennelmaster/helper dog, minigame rounds and player reporting"
+  "previousPublication": "2d186e68c45729f7c96a28bf63f2974c3ef2be2c",
+  "downloadBytes": 376258476,
+  "changes": "Revised tutorial and tavern transition, Flurry of Blows, Astral Visage and Bear combat animations.",
+  "tutorialAndSaveChecksPassed": true
 }
