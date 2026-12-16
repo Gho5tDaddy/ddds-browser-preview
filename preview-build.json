@@ -7,28 +7,28 @@
     },
     {
       "path": "index.html",
-      "bytes": 9125,
-      "sha256": "18f2de0a250dded160cc8981b2e918539a905f51f7ea7505d875148d896b9f78"
+      "bytes": 8958,
+      "sha256": "0308ab13ccbecc3d128b6d40b569d9fd9095375643a47d746ab35efde49985cd"
     },
     {
       "path": "preview-assets.json",
       "bytes": 646,
-      "sha256": "f08c914f10487b7ee0b67d14195906a9cf0c1b118d13dd0f6546ca9c6c45c554"
+      "sha256": "f2f3845ec20c78e252bcea427fe7690621c045072cb2cd06e9df4b5ed070d32a"
     },
     {
       "path": "preview-worker.js",
-      "bytes": 2294,
-      "sha256": "a03132f9b923bdccafa6229e403606fea3270a7aedc827c6d9fe908e848387aa"
+      "bytes": 2251,
+      "sha256": "6d2a59e5ec30872ddc99543912fe9294bf9864dd88979b6b7f08a784823e483b"
     },
     {
       "path": "TemplateData/browser-startup.js",
-      "bytes": 1068,
-      "sha256": "bb7d7c00992e75700af294b24b11e14c710c1ed72adebfa6f3556bbda7dff3c5"
+      "bytes": 1038,
+      "sha256": "e42d4e9e7e7fe9bbe602c897a8ef3f87ef28c5b0d1487748a286ce75d93a4b23"
     },
     {
       "path": "TemplateData/render-budget.js",
-      "bytes": 1842,
-      "sha256": "92a2883c54db241240f6fb1d0813964ac35401a153a5ad5e824ce3c38c37db61"
+      "bytes": 1797,
+      "sha256": "f141d3ca1c52b304ae049b27b4a742c7daeb54e5fc1ba9a2ca0c9e6c8d94300b"
     },
     {
       "path": "TemplateData/title.png",
@@ -37,73 +37,73 @@
     },
     {
       "path": "TemplateData/touch-pad.css",
-      "bytes": 3771,
-      "sha256": "debf118d3941b6cc0ee84b0de1be8ed1e7fa4630836b64de6dee4d2b3d2f1d8d"
+      "bytes": 3661,
+      "sha256": "52fa4c793209a83702dba4cdcfdfc150fa10e846cac56a4833c349f3f4654476"
     },
     {
       "path": "TemplateData/touch-pad.js",
-      "bytes": 3867,
-      "sha256": "38005d3f701b2d69e15e5d85d8da538cd345fe3359eba090f60c7be0eae7d088"
+      "bytes": 3759,
+      "sha256": "939cdd4ca5e360a52eaab3bfdd609d6613bbef1eaa0b611b3730410c817b2ef3"
     },
     {
       "path": "StreamingAssets/Licenses/LilitaOne-OFL.txt",
-      "bytes": 4484,
-      "sha256": "b03c60af32c7bb99a7ae02e3af66a5a6e0632ec090007771de34c0c934f85137"
+      "bytes": 4390,
+      "sha256": "9c14147639ea90cfa41b0645c77b4fa642494d11696e2a9f5cd2d9b5843c1a6e"
     },
     {
-      "path": "Build/1ebffd20950ca51f68fff0ae2dce20a7.wasm.30118e62d9e427a3.0.gz",
-      "bytes": 24156508,
-      "sha256": "30118e62d9e427a3bc3b297e0d315942b137ad9f570dfaaff9dce2c1a05aebf2"
-    },
-    {
-      "path": "Build/78ed0d7eb65606a3894f6a5e3f966a9a.data.37f2db40ed5f7859.0.gz",
-      "bytes": 83886080,
-      "sha256": "f3d6b87b691152ffe75c858bb53ccc96b9dba074541b1587183e4015b88bd94a"
-    },
-    {
-      "path": "Build/78ed0d7eb65606a3894f6a5e3f966a9a.data.37f2db40ed5f7859.1.gz",
-      "bytes": 83886080,
-      "sha256": "7444f8da35fb83ded82ba875b761d0658650c0768b70f36560121f8a84390089"
-    },
-    {
-      "path": "Build/78ed0d7eb65606a3894f6a5e3f966a9a.data.37f2db40ed5f7859.2.gz",
-      "bytes": 83886080,
-      "sha256": "56baf7263b89a3287e4f966c412b68dc92b58d7c1dc153dd6299fcd64fcef07a"
-    },
-    {
-      "path": "Build/78ed0d7eb65606a3894f6a5e3f966a9a.data.37f2db40ed5f7859.3.gz",
-      "bytes": 83886080,
-      "sha256": "85eae92c7fee58cbc0f48f5b397352a7852ad35461751baab6bccc743901132f"
-    },
-    {
-      "path": "Build/78ed0d7eb65606a3894f6a5e3f966a9a.data.37f2db40ed5f7859.4.gz",
-      "bytes": 13907714,
-      "sha256": "dc7a10028ce31bc0ddd8abeffc34224b042b0ace6e10194465c3625854dbba9d"
-    },
-    {
-      "path": "Build/ab06bfc2d36a5fa4cff0439c666700c4.loader.js",
+      "path": "Build/4dd54615ffcb73453b62b49768861b9f.loader.js",
       "bytes": 58344,
-      "sha256": "7114c53e3a76475df1f1d1b34a424000fd67fa916aa6325b3052cdc516a7ad1d"
+      "sha256": "06da233ad89930131b046a79a326869d5c0ca066ad51eeea2f0850783bbbde7c"
     },
     {
-      "path": "Build/b9a7a432a0e544d02b17c895338127fd.framework.js",
-      "bytes": 827525,
-      "sha256": "6a66ae3fb8f6a55b6e2801c2f5c699445a91f3ffae03ab9fe47bf778cdfb4d13"
+      "path": "Build/8c029d0a13cbe2249ed1cbe6fba0112c.wasm.11e04dd7627492c8.0.gz",
+      "bytes": 24183900,
+      "sha256": "11e04dd7627492c8dbfac431681c9ef9729c033e59b7fa2559256da99d27e816"
+    },
+    {
+      "path": "Build/d31a7ae3e299deae963c4a8af7066249.framework.js",
+      "bytes": 827644,
+      "sha256": "ed8a1fd1425266be4751baaba2a94ed11f9df2623b9d3dc10ef07796c0eab459"
+    },
+    {
+      "path": "Build/d9b51df8b9440c4d1925555f115ac0c2.data.334339816daca2f2.0.gz",
+      "bytes": 83886080,
+      "sha256": "64c360c160b74ae7a9de071b10a8b4e716054202d19f2843fe82ad5f3fba7a7b"
+    },
+    {
+      "path": "Build/d9b51df8b9440c4d1925555f115ac0c2.data.334339816daca2f2.1.gz",
+      "bytes": 83886080,
+      "sha256": "c0703900fcea43b178e5bfdf2b3d3048e191301f7f859710c18da4a4ea538de4"
+    },
+    {
+      "path": "Build/d9b51df8b9440c4d1925555f115ac0c2.data.334339816daca2f2.2.gz",
+      "bytes": 83886080,
+      "sha256": "34c5abf02e8af5f822cf0ef40537eb9a5d5aefda043f0e53042c4228147e93a2"
+    },
+    {
+      "path": "Build/d9b51df8b9440c4d1925555f115ac0c2.data.334339816daca2f2.3.gz",
+      "bytes": 83886080,
+      "sha256": "635ed16781993fd1d7cc4936b7ef004b70c0b59d80098554868e7a57756308bc"
+    },
+    {
+      "path": "Build/d9b51df8b9440c4d1925555f115ac0c2.data.334339816daca2f2.4.gz",
+      "bytes": 21303669,
+      "sha256": "aae46ba2d073e9676547fd1c0cd4eb2cb4adcc4067c270a3e9ef4a6d5c5105bf"
     }
   ],
   "compressed": [
     {
-      "file": "Build/1ebffd20950ca51f68fff0ae2dce20a7.wasm",
-      "rawBytes": 107150721,
-      "downloadBytes": 24156508,
-      "sha256": "30118e62d9e427a3bc3b297e0d315942b137ad9f570dfaaff9dce2c1a05aebf2",
+      "file": "Build/8c029d0a13cbe2249ed1cbe6fba0112c.wasm",
+      "rawBytes": 107352211,
+      "downloadBytes": 24183900,
+      "sha256": "11e04dd7627492c8dbfac431681c9ef9729c033e59b7fa2559256da99d27e816",
       "parts": 1
     },
     {
-      "file": "Build/78ed0d7eb65606a3894f6a5e3f966a9a.data",
-      "rawBytes": 397732867,
-      "downloadBytes": 349452034,
-      "sha256": "37f2db40ed5f7859a996e36a7d3a3c1d9ff4dcef1bf7d3c7d20330b8bce828d3",
+      "file": "Build/d9b51df8b9440c4d1925555f115ac0c2.data",
+      "rawBytes": 406212697,
+      "downloadBytes": 356847989,
+      "sha256": "334339816daca2f2760fd64d96237e8f250b2a91f64d48a2cecea9d6a762d7f6",
       "parts": 5
     }
   ]

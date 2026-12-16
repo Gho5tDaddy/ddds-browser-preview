@@ -1,9 +1,9 @@
 {
   "kind": "Playable development preview",
-  "source": "385405f5c86cf41add623975b915fd96bcbda795",
+  "source": "dfb06adf3a63cad67251610e279e5729eac49ffa",
   "unity": "6000.3.24f1",
-  "previousPublication": "2d186e68c45729f7c96a28bf63f2974c3ef2be2c",
-  "downloadBytes": 376258476,
-  "changes": "Revised tutorial and tavern transition, Flurry of Blows, Astral Visage and Bear combat animations.",
+  "previousPublication": "dbe1bd0685d854e6cc62d4c8d81ed8c086607fb6",
+  "downloadBytes": 383681345,
+  "changes": "Ferocitus carries a detailed double-bit axe in combat while idle, walking and using his normal Heavy attack.",
   "tutorialAndSaveChecksPassed": true
 }
